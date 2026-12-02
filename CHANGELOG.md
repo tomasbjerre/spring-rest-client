@@ -1,3 +1,14 @@
+## 2.0.3 (2026-11-28)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#40) ([302d3](https://github.com/tomasbjerre/spring-rest-client/commit/302d322fe3ea0e2) renovate[bot])  
+- update dependency org.springframework:spring-web to v7.1.0 (#39) ([49e6a](https://github.com/tomasbjerre/spring-rest-client/commit/49e6a0c9b10877a) renovate[bot])  
+- update dependency gradle to v9.9.2 (#38) ([2f002](https://github.com/tomasbjerre/spring-rest-client/commit/2f002d8e302cf18) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#37) ([378be](https://github.com/tomasbjerre/spring-rest-client/commit/378be6107dc75c1) renovate[bot])  
+- update dependency gradle to v9.9.1 (#36) ([06b1d](https://github.com/tomasbjerre/spring-rest-client/commit/06b1d065ca1bf10) renovate[bot])  
+- update dependency gradle to v9.9.0 (#35) ([f45fa](https://github.com/tomasbjerre/spring-rest-client/commit/f45fa2d76fa970b) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#34) ([61419](https://github.com/tomasbjerre/spring-rest-client/commit/614191cbff2d8e2) renovate[bot])  
 ## 2.0.2 (2026-10-27)
 
 ### Dependency updates
