@@ -39,7 +39,8 @@ public class MixedUseCasesApiTest extends BaseApiTest<MixedUseCasesApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/base/doget/1"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -56,7 +57,8 @@ public class MixedUseCasesApiTest extends BaseApiTest<MixedUseCasesApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/base"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -73,6 +75,7 @@ public class MixedUseCasesApiTest extends BaseApiTest<MixedUseCasesApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/base/"
-        } ]""");
+        } ]\
+        """);
   }
 }

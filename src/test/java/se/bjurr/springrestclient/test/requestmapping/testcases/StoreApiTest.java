@@ -32,7 +32,8 @@ public class StoreApiTest extends BaseApiTest<StoreApi> {
           },
           "method" : "DELETE",
           "url" : "http://localhost:X/store/order/123"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -53,7 +54,8 @@ public class StoreApiTest extends BaseApiTest<StoreApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/store/order/456"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -79,7 +81,8 @@ public class StoreApiTest extends BaseApiTest<StoreApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/store/order"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -100,6 +103,7 @@ public class StoreApiTest extends BaseApiTest<StoreApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/store/inventory"
-        } ]""");
+        } ]\
+        """);
   }
 }

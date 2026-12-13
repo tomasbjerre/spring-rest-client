@@ -36,7 +36,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/pet"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -56,7 +57,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "DELETE",
           "url" : "http://localhost:X/pet/123"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -79,7 +81,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/pet/findByStatus?status=asdas"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -103,7 +106,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/pet/findByStatusListMap?status=asdas"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -126,7 +130,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/pet/findByStatus?status=asdas"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -147,7 +152,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/pet/123"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -166,7 +172,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "PUT",
           "url" : "http://localhost:X/pet"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -185,7 +192,8 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/pet/123?name=asd&status=fgfg"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -204,6 +212,7 @@ public class PetApiTest extends BaseApiTest<PetApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/pet/123/uploadImage"
-        } ]""");
+        } ]\
+        """);
   }
 }
