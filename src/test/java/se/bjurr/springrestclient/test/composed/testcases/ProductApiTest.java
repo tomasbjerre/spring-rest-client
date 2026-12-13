@@ -37,7 +37,8 @@ public class ProductApiTest extends BaseApiTest<ProductApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/product"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -59,7 +60,8 @@ public class ProductApiTest extends BaseApiTest<ProductApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/product/1"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -84,7 +86,8 @@ public class ProductApiTest extends BaseApiTest<ProductApi> {
           },
           "method" : "PUT",
           "url" : "http://localhost:X/product/1"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -104,6 +107,7 @@ public class ProductApiTest extends BaseApiTest<ProductApi> {
           },
           "method" : "DELETE",
           "url" : "http://localhost:X/product/1"
-        } ]""");
+        } ]\
+        """);
   }
 }

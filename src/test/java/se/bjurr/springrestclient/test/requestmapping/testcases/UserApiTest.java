@@ -38,7 +38,8 @@ public class UserApiTest extends BaseApiTest<UserApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/user/tomas"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -58,7 +59,8 @@ public class UserApiTest extends BaseApiTest<UserApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/user"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -78,7 +80,8 @@ public class UserApiTest extends BaseApiTest<UserApi> {
           },
           "method" : "POST",
           "url" : "http://localhost:X/user/createWithArray"
-        } ]""");
+        } ]\
+        """);
   }
 
   @Test
@@ -96,6 +99,7 @@ public class UserApiTest extends BaseApiTest<UserApi> {
           },
           "method" : "GET",
           "url" : "http://localhost:X/user/login?username=a&password=b"
-        } ]""");
+        } ]\
+        """);
   }
 }

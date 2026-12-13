@@ -45,6 +45,7 @@ public class SimpleExampleTest extends BaseApiTest<StoreApi> {
           },
           "method" : "DELETE",
           "url" : "http://localhost:X/store/order/1234"
-        } ]""");
+        } ]\
+        """);
   }
 }
